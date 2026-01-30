@@ -11,6 +11,9 @@ public class P1MJUT {
           System.out.println("en crear");
            System.out.println("repositorio");
             System.out.println("usando git");
+            System.out.println("por medio de");
+            System.out.println("la consola de");
+            System.out.println("gitbash");
             
     }
     
